@@ -1,6 +1,6 @@
 # Da Reunião ao Documento: Design Docs do Sistema de Webhooks
 
-> Entrega do desafio **"Da Reunião ao Documento: Design Docs Gerados por IA"** do MBA em Engenharia de Software com IA (Full Cycle). Enunciado original: [devfullcycle/mba-ia-desafio-design-docs-com-ia](https://github.com/devfullcycle/mba-ia-desafio-design-docs-com-ia).
+> Entrega do desafio **"Da Reunião ao Documento: Design Docs Gerados por IA"** do MBA em Engenharia de Software com IA (Full Cycle). Enunciado original: [devfullcycle/mba-ia-desafio-design-docs-com-ia](https://github.com/devfullcycle/mba-ia-desafio-design-docs-com-ia). Exercício na plataforma: [Full Cycle — Design Docs com IA](https://plataforma.fullcycle.com.br/courses/a091b0fe-a5c6-4287-a3d3-1ec61defcfd3/413/224/266/conteudos?projeto=70&fase=299).
 
 ## Sobre o desafio
 
